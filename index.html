@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja" data-game="template">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini App</title>
+  <link rel="stylesheet" href="./assets_base.css" />
+  <link rel="stylesheet" href="./game.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1 id="title" class="title">Mini App</h1>
+      <p id="desc" class="desc">説明</p>
+    </header>
+
+    <section class="panel">
+      <div class="hud" aria-label="ステータス">
+        <div class="hud-item"><span class="label">TIME</span> <span id="time">--</span></div>
+        <div class="hud-item"><span class="label">SCORE</span> <span id="score">0</span></div>
+        <div class="hud-item"><span class="label">BEST</span> <span id="best">--</span></div>
+      </div>
+
+      <div id="gameArea" class="game-area" role="application" aria-label="ゲームエリア"></div>
+
+      <p id="message" class="message"></p>
+
+      <div class="controls">
+        <button id="startBtn" class="btn primary">START</button>
+        <button id="resetBtn" class="btn">RESET</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small id="meta"></small>
+    </footer>
+  </main>
+
+  <script src="./assets_core.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>

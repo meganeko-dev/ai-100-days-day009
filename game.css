@@ -1,0 +1,78 @@
+/* game.css */
+
+/* 全体背景 */
+[data-game="day09-bomb"] .game-area {
+    background: #1a1a1a;
+    color: #00ff41; /* レトロPC風グリーン */
+    font-family: 'Courier New', Courier, monospace;
+    flex-direction: column;
+    padding: 20px;
+  }
+  
+  /* 爆弾の数字表示（ニキシー管・デジタル風） */
+  .bomb-display {
+    font-size: 3rem;
+    letter-spacing: 10px;
+    margin: 20px 0;
+    color: #ff3e3e;
+    text-shadow: 0 0 10px rgba(255, 62, 62, 0.7);
+  }
+  
+  /* 入力欄 */
+  .code-input {
+    background: #333;
+    border: 2px solid #555;
+    color: #fff;
+    font-size: 1.5rem;
+    width: 120px;
+    text-align: center;
+    padding: 8px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    outline: none;
+  }
+  
+  .code-input:focus {
+    border-color: #00ff41;
+  }
+  
+  /* 警告状態（残り10秒） */
+  .is-danger {
+    color: #ff0000 !important;
+    animation: blink 0.5s infinite alternate;
+  }
+  
+  @keyframes blink {
+    from { opacity: 1; }
+    to { opacity: 0.5; }
+  }
+  
+  /* シェイクアニメーション（ミス時） */
+  .shake {
+    animation: shake 0.4s;
+  }
+  
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-8px); }
+    50% { transform: translateX(8px); }
+    75% { transform: translateX(-8px); }
+  }
+  
+  /* ヒント・履歴エリア */
+  .bomb-info {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    text-align: left;
+    width: 100%;
+    max-width: 300px;
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    margin-top: 10px;
+    color: #aaa;
+  }
+  
+  .trial-count {
+    font-weight: bold;
+    color: #ff9800;
+  }
